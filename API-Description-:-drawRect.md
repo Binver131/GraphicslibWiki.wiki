@@ -39,3 +39,7 @@ typedef struct {
 ````
 resvered
 ````
+* **Issue waited for solve**
+1. The line stipple for rect has not implented, now only solid line is available.
+
+
