@@ -1,1 +1,1 @@
-Welcome to the GraphicslibWiki wiki!
+Welcome to the GraphicslibWiki wiki！
